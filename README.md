@@ -63,21 +63,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://juw12.github.io/kilat/"><img src="media/kilat.jpg" alt="Kilat: engineering calculations with checked units" width="100%"></a><br>
+      <b><a href="https://juw12.github.io/kilat/">Kilat</a></b>: A small programming language for engineering calculations and safe scripts, written from scratch in Rust with no dependencies: units and types are checked before a program runs, so <code>2 m + 3 kg</code> is refused instead of printing a number, and scripts run in a sandbox with step and memory limits. It runs in the browser, inside Python and as a Cairn plugin. <a href="https://github.com/juw12/kilat#on-an-android-phone">Android app</a>.<br>
+      <sub><a href="https://juw12.github.io/kilat/">Live demo</a> · <a href="https://github.com/juw12/kilat/releases/latest">Download</a> · <a href="https://juw12.github.io/p/kilat/">Landing page</a> · 29 test files · <a href="https://github.com/juw12/kilat#readme">README</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://juw12.github.io/projects/glow/"><img src="media/glow.jpg" alt="Glow" width="100%"></a><br>
       <b><a href="https://juw12.github.io/projects/glow/">Glow</a></b>: Six AI apps and a Telegram bot on one free account, in 4 languages. No API keys, and the apps keep working offline.<br>
       <sub><a href="https://juw12.github.io/projects/glow/">Live demo</a> · <a href="https://github.com/juw12/projects/releases/tag/glow-windows">Download</a> · <a href="https://juw12.github.io/p/glow/">Landing page</a> · 59 test files · <a href="https://github.com/juw12/projects/tree/main/apps/glow#readme">README</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/projects/twin/"><img src="media/twin.jpg" alt="Twin" width="100%"></a><br>
       <b><a href="https://juw12.github.io/projects/twin/">Twin</a></b>: Invest and day-trade with a twin that replays 10,000 futures before you risk real money.<br>
       <sub><a href="https://juw12.github.io/projects/twin/">Live demo</a> · <a href="https://github.com/juw12/projects/releases/tag/twin">Download</a> · <a href="https://juw12.github.io/p/twin/">Landing page</a> · 135 test files · <a href="https://github.com/juw12/projects/tree/main/apps/twin#readme">README</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://juw12.github.io/kilat/"><img src="media/kilat.jpg" alt="Kilat: engineering calculations with checked units" width="100%"></a><br>
-      <b><a href="https://juw12.github.io/kilat/">Kilat</a></b>: A small programming language for engineering calculations and safe scripts, written from scratch in Rust with no dependencies: units and types are checked before a program runs, so <code>2 m + 3 kg</code> is refused instead of printing a number, and scripts run in a sandbox with step and memory limits. It runs in the browser, inside Python and as a Cairn plugin. <a href="https://github.com/juw12/kilat#on-an-android-phone">Android app</a>.<br>
-      <sub><a href="https://juw12.github.io/kilat/">Live demo</a> · <a href="https://github.com/juw12/kilat/releases/latest">Download</a> · <a href="https://juw12.github.io/p/kilat/">Landing page</a> · 29 test files · <a href="https://github.com/juw12/kilat#readme">README</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/projects/mint/web.html"><img src="media/mint.jpg" alt="Mint" width="100%"></a><br>
