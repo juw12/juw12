@@ -8,6 +8,10 @@ The order is hand-ranked (grouped under type headings, most solid first inside e
 never changed here: only the status line (between <!--live--> markers) is managed. New bullets are picked up
 automatically as long as they contain a "Source" badge linking to GitHub.
 
+A bullet may also hold <!--release-->...<!--/release-->. That part is rewritten to the newest GitHub
+release of the bullet's source ("Newest release [v1.2.3](link): what the release title says."), so a
+release shows up here without anyone editing the README. Bullets without the marker are left alone.
+
 Every status line is plain text (no emoji) and starts with two ways to read about
 the project: "Landing page" (a marketing page from .github/landing.json, a copy of
 https://juw12.github.io/p/landing.json) and "README" (the source's README).
@@ -37,6 +41,7 @@ CAPTION = (
 )
 
 STATUS_RE = re.compile(r"<br><sub><!--live-->.*?<!--/live--></sub>")
+RELEASE_RE = re.compile(r"<!--release-->.*?<!--/release-->")
 SOURCE_RE = re.compile(r"\[!\[Source\]\([^)]*\)\]\((https://github\.com/[^)\s]+)\)")
 API_ROOT = "https://api.github.com"
 LANDING_FILE = Path(__file__).resolve().parents[1] / "landing.json"
@@ -107,6 +112,24 @@ def fetch_activity(source: tuple[str, str, str | None, str], now: dt.datetime) -
     }
 
 
+def fetch_release(source: tuple[str, str, str | None, str]) -> str | None:
+    """The managed release sentence for a source, or None when the repo has no release (the old text stays)."""
+    owner, repo, _, _ = source
+    try:
+        release = api(f"/repos/{owner}/{repo}/releases/latest")
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            return None
+        raise
+    # Release titles look like "Goalie v0.4.10: short encoded text is decoded too": keep what follows the colon.
+    name = (release.get("name") or "").strip()
+    headline = name.split(": ", 1)[1].rstrip(".") if ": " in name else ""
+    sentence = f"Newest release [{release['tag_name']}]({release['html_url']})"
+    if headline:
+        sentence += f": {headline}"
+    return f"<!--release-->{sentence}.<!--/release-->"
+
+
 def status_line(info: dict | None, now: dt.datetime, links: str = "") -> str:
     parts = [links] if links else []
     if info:
@@ -150,6 +173,10 @@ def update(readme_text: str, now: dt.datetime) -> str:
         activity = dict(zip(unique_sources, pool.map(lambda source: fetch_activity(source, now), unique_sources)))
 
     for index, bullet, source, link in bullet_rows:
+        if source and RELEASE_RE.search(bullet):
+            release = fetch_release(source)
+            if release:
+                bullet = RELEASE_RE.sub(lambda _match: release, bullet)
         info = activity.get(source) if source else None
         lines[index] = bullet + status_line(info, now, link)
 
