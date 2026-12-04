@@ -25,6 +25,7 @@
   <a href="https://github.com/juw12/projects/releases"><img src="https://img.shields.io/github/downloads/juw12/projects/total?label=release%20downloads&style=flat&labelColor=24292f&color=0969da" alt="Release downloads"></a>
   <a href="https://juw12.github.io/p/"><img src="https://img.shields.io/badge/public%20projects-50%2B-0969da?style=flat&labelColor=24292f&color=0969da" alt="50+ public projects"></a>
   <a href="https://github.com/juw12/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0969da?style=flat&labelColor=24292f&color=0969da" alt="All projects MIT licensed"></a>
+  <a href="https://juw12.github.io/makerstall/s/juw12/"><img src="https://juw12.github.io/makerstall/badge.svg" alt="My stall on Makerstall: every project with its price and where it is listed" height="20"></a>
 </p>
 
 <table>
