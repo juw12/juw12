@@ -53,8 +53,8 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/cairn/?demo=1"><img src="media/cairn.jpg" alt="Cairn: a second brain that lives inside your repo" width="100%"></a><br>
-      <b><a href="https://juw12.github.io/cairn/?demo=1">Cairn</a></b>: A second brain that lives inside your repo: ideas, decisions and tasks as plain Markdown next to the code. Claude, Cursor or Copilot search and update it over MCP, a live dashboard shows your AI coding sessions, and your phone pairs by QR and stays in sync. A desktop app for Windows and Mac, an Android app, and the web app on an iPhone's home screen. Works with Obsidian; zero dependencies.<br>
-      <sub><a href="https://juw12.github.io/cairn/?demo=1">Live demo</a> · <a href="https://juw12.github.io/brain/">My public brain</a> · <a href="https://juw12.github.io/p/cairn/">Landing page</a> · 59 test files · <a href="https://github.com/juw12/cairn#readme">README</a></sub>
+      <b><a href="https://juw12.github.io/cairn/?demo=1">Cairn</a></b>: A second brain that lives inside your repo: ideas, decisions and tasks as plain Markdown next to the code. Claude, Cursor or Copilot search and update it over MCP, a live dashboard shows your AI coding sessions, and your phone pairs by QR and stays in sync. <code>cairn doctor</code> checks that an AI assistant starting with no memory can find its way in it. A desktop app for Windows and Mac, an Android app, and the web app on an iPhone's home screen. Works with Obsidian; zero dependencies.<br>
+      <sub><a href="https://juw12.github.io/cairn/?demo=1">Live demo</a> · <a href="https://juw12.github.io/brain/">My public brain</a> · <a href="https://juw12.github.io/p/cairn/">Landing page</a> · 60 test files · <a href="https://github.com/juw12/cairn#readme">README</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/buddy/"><img src="media/buddy.jpg" alt="Buddy" width="100%"></a><br>
