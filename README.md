@@ -16,7 +16,8 @@
   <a href="#building">Building</a> ·
   <a href="#tools">Tools</a> ·
   <a href="#games">Games</a> ·
-  <a href="https://juw12.github.io/p/"><b>All landing pages</b></a>
+  <a href="https://juw12.github.io/p/"><b>All landing pages</b></a> ·
+  <a href="https://github.com/juw12/juw12/blob/main/LISTED.md"><b>Where it is listed</b></a>
 </p>
 
 <p align="center">
