@@ -78,6 +78,7 @@ A line is here only when its page answered on that day, or when a list's maintai
 
 | Project | Where | State |
 |---|---|---|
+| Cairn | [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management/pull/141) | pull request open |
 | Cairn | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/636) | pull request open |
 | Cairn | [habitoai/awesome-mcp-servers](https://github.com/habitoai/awesome-mcp-servers/pull/391) | pull request open |
 | Cairn | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/19607) | pull request open |
@@ -107,4 +108,3 @@ A line is here only when its page answered on that day, or when a list's maintai
 | Talos | [flatlogic/awesome-ai-software-development-agents](https://github.com/flatlogic/awesome-ai-software-development-agents/pull/42) | pull request open |
 | Talos | [TartarusAIDev/awesome-ai-coding-agents](https://github.com/TartarusAIDev/awesome-ai-coding-agents/pull/3) | pull request open |
 | Tolstack | [awelist/awesome-mechanical-engineering](https://github.com/awelist/awesome-mechanical-engineering/pull/51) | pull request open |
-| Tools | [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management/pull/141) | pull request open |
