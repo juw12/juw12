@@ -1,8 +1,8 @@
 # Where the projects are listed
 
-**28 listings of 8 projects on 22 places**, and 31 more waiting for an answer. Checked 12 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 108 pending listings and launches. Checked 12 Dec 2026.
 
-A line is here only when its page answered on that day, or when a list's maintainer merged the pull request. Kept by [ReachPilot](https://github.com/juw12/reachpilot), which opens every link once a day; the page is written again when a line changes.
+Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
 ## Listed
 
@@ -22,12 +22,13 @@ A line is here only when its page answered on that day, or when a list's maintai
 
 | Where | What it is | Since | Note |
 |---|---|---|---|
-| [Glama](https://glama.ai/mcp/servers/juw12/precedent) | MCP directory | 13 Nov 2026 |  |
+| [Glama](https://glama.ai/mcp/servers/juw12/precedent) | MCP directory | 13 Nov 2026 | tool score A |
 | [M8ven Trust Index](https://m8ven.ai/mcp/juw12/precedent) | MCP directory | 13 Nov 2026 | grade B |
 | [MCP Toplist](https://mcptoplist.com/server/io.github.juw12%2Fprecedent) | MCP directory | seen 11 Dec 2026 | picked it up from the registry by itself; found 11 Dec 2026 |
 | [mcp.so](https://mcp.so/server/precedent/juw12) | MCP directory | seen 11 Dec 2026 |  |
 | [mcpservers.org](https://mcpservers.org/servers/juw12/precedent) | MCP directory | 13 Nov 2026 |  |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.juw12/precedent) | MCP registry | 13 Nov 2026 | io.github.juw12/precedent |
+| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | curated list | 12 Dec 2026 | [pull request merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9167) |
 
 ### [Goalie](https://github.com/juw12/goalie) · checks agent skills, MCP servers and tools before you load them (formerly Hexbane)
 
@@ -74,38 +75,115 @@ A line is here only when its page answered on that day, or when a list's maintai
 |---|---|---|---|
 | [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) | curated list | 5 Dec 2026 | [pull request merged](https://github.com/rzashakeri/beautify-github-profile/pull/145) |
 
-## Waiting for an answer
+## Pending listings and launches
 
 | Project | Where | State |
 |---|---|---|
+| Batam Uncle Says | TinyLaunch | waiting |
+| Bilas | Product Hunt | scheduled for 2026-12-20 |
+| Bilas | TinyLaunch | waiting |
+| Buddy | [PeerPush](https://peerpush.com/p/buddy-a6d7e7eb) | queued |
+| Buddy | Product Hunt | scheduled for 2026-12-16 |
+| Buddy | TinyLaunch | waiting |
 | Cairn | [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management/pull/141) | pull request open |
 | Cairn | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/636) | pull request open |
 | Cairn | [habitoai/awesome-mcp-servers](https://github.com/habitoai/awesome-mcp-servers/pull/391) | pull request open |
+| Cairn | [PeerPush](https://peerpush.com/p/cairn-42ab7421) | queued |
+| Cairn | [Product Hunt](https://www.producthunt.com/posts/cairn-16) | reported live; awaiting page verification |
 | Cairn | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/19607) | pull request open |
+| Cairn | TinyLaunch | waiting |
+| Earlystar | [PeerPush](https://peerpush.com/p/earlystar-120efcbb) | queued |
+| Earlystar | Product Hunt | scheduled for 2026-12-15 |
+| Earlystar | TinyLaunch | waiting |
+| Gate | [PeerPush](https://peerpush.com/p/gate-2cf0ba2e) | queued |
+| Gate | Product Hunt | scheduled for 2026-12-14 |
+| Gate | TinyLaunch | waiting |
 | Goalie | [beyefendi/awesome-llm-security](https://github.com/beyefendi/awesome-llm-security/pull/127) | pull request open |
 | Goalie | [EvanThomasLuke/Awesome-AI-Security-Skills](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills/issues/13) | issue open |
 | Goalie | [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security/pull/65) | pull request open |
 | Goalie | [muellerberndt/awesome-ai-security](https://github.com/muellerberndt/awesome-ai-security/pull/85) | pull request open |
 | Goalie | [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security/pull/683) | pull request open |
+| Goalie | [Product Hunt](https://www.producthunt.com/posts/goalie-8fdac32c-bc0d-4f60-988b-07fa00ef7725) | reported live; awaiting page verification |
 | Goalie | [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security/pull/207) | pull request open |
 | Goalie | [punkpeye/awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools/pull/516) | pull request open |
 | Goalie | [RiccardoBiosas/awesome-MLSecOps](https://github.com/RiccardoBiosas/awesome-MLSecOps/pull/125) | pull request open |
 | Goalie | [TalEliyahu/Awesome-AI-Security](https://github.com/TalEliyahu/Awesome-AI-Security/pull/201) | pull request open |
+| Goalie | TinyLaunch | waiting |
 | Goalie | [wearetyomsmnv/Awesome-LLMSecOps](https://github.com/wearetyomsmnv/Awesome-LLMSecOps/pull/116) | pull request open |
+| Hoki | Product Hunt | scheduled for 2026-12-27 |
+| Hoki | TinyLaunch | waiting |
+| Inti | TinyLaunch | waiting |
+| Jepret | Product Hunt | scheduled for 2027-01-08 |
+| Jepret | TinyLaunch | waiting |
+| Kemudi | Product Hunt | scheduled for 2026-12-21 |
+| Kemudi | TinyLaunch | waiting |
 | Kilat | [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages/pull/553) | pull request open |
+| Kilat | Product Hunt | scheduled for 2026-12-30 |
+| Kilat | TinyLaunch | waiting |
+| Lahap | TinyLaunch | waiting |
+| Lineup | Product Hunt | scheduled for 2026-12-18 |
+| Lineup | TinyLaunch | waiting |
+| Makerstall | [PeerPush](https://peerpush.com/p/makerstall-cc9ded8b) | queued |
+| Makerstall | [Product Hunt](https://www.producthunt.com/posts/makerstall) | reported live; awaiting page verification |
+| Makerstall | TinyLaunch | waiting |
+| Meetline | TinyLaunch | waiting |
+| Mise | Product Hunt | scheduled for 2026-12-26 |
+| Mise | TinyLaunch | waiting |
+| Morrow | TinyLaunch | waiting |
+| Neon Coast | [PeerPush](https://peerpush.com/p/neon-coast-31acc548) | queued |
+| Neon Coast | Product Hunt | scheduled for 2026-12-19 |
 | Neon Coast | [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames/pull/95) | pull request open |
+| Neon Coast | TinyLaunch | waiting |
+| Nongkrong | Product Hunt | scheduled for 2027-01-02 |
+| Nongkrong | TinyLaunch | waiting |
 | Nudge | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/4240) | issue open |
+| Nudge | TinyLaunch | waiting |
+| Peakwise | TinyLaunch | waiting |
 | Precedent | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/645) | pull request open |
 | Precedent | [habitoai/awesome-mcp-servers](https://github.com/habitoai/awesome-mcp-servers/pull/398) | pull request open |
+| Precedent | [PeerPush](https://peerpush.com/p/precedent-eec0f59e) | queued |
+| Precedent | [Product Hunt](https://www.producthunt.com/posts/precedent-2) | reported live; awaiting page verification |
 | Precedent | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/19632) | pull request open |
-| Precedent | [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/9167) | pull request open |
+| Precedent | TinyLaunch | waiting |
 | Retrace | [doanbactam/awesome-stable-diffusion](https://github.com/doanbactam/awesome-stable-diffusion/pull/28) | pull request open |
 | Retrace | [osintshifu/awesome-osint-repos](https://github.com/osintshifu/awesome-osint-repos/issues/27) | issue open |
 | Retrace | [paulortiz199928/awesome-c2pa](https://github.com/paulortiz199928/awesome-c2pa/pull/10) | pull request open |
+| Retrace | Product Hunt | scheduled for 2026-12-22 |
+| Retrace | TinyLaunch | waiting |
+| Riak | Product Hunt | scheduled for 2026-12-12 |
+| Riak | TinyLaunch | waiting |
+| Ruang | Product Hunt | scheduled for 2027-01-09 |
+| Ruang | TinyLaunch | waiting |
+| Scentvec | Product Hunt | scheduled for 2027-01-07 |
+| Scentvec | TinyLaunch | waiting |
+| Skillmouse | Product Hunt | scheduled for 2026-12-17 |
+| Skillmouse | TinyLaunch | waiting |
+| Spry | Product Hunt | scheduled for 2027-01-04 |
+| Spry | TinyLaunch | waiting |
+| Steward | Product Hunt | scheduled for 2026-12-23 |
+| Steward | TinyLaunch | waiting |
+| Tagalong | TinyLaunch | waiting |
 | Talos | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent/issues/641) | issue open |
 | Talos | [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1468) | pull request open |
 | Talos | [bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents/pull/743) | pull request open |
 | Talos | [EndoTheDev/Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama/pull/203) | pull request open |
 | Talos | [flatlogic/awesome-ai-software-development-agents](https://github.com/flatlogic/awesome-ai-software-development-agents/pull/42) | pull request open |
+| Talos | [PeerPush](https://peerpush.com/p/talos-b231e232) | queued |
+| Talos | [Product Hunt](https://www.producthunt.com/posts/talos-8) | reported live; awaiting page verification |
 | Talos | [TartarusAIDev/awesome-ai-coding-agents](https://github.com/TartarusAIDev/awesome-ai-coding-agents/pull/3) | pull request open |
+| Talos | TinyLaunch | waiting |
+| Teduh | Product Hunt | scheduled for 2026-12-13 |
+| Teduh | TinyLaunch | waiting |
+| Telisik | Product Hunt | scheduled for 2026-12-28 |
+| Telisik | TinyLaunch | waiting |
+| Titip | Product Hunt | scheduled for 2027-01-05 |
+| Titip | TinyLaunch | waiting |
 | Tolstack | [awelist/awesome-mechanical-engineering](https://github.com/awelist/awesome-mechanical-engineering/pull/51) | pull request open |
+| Tolstack | [PeerPush](https://peerpush.com/p/tolstack-f97aa8e4) | queued |
+| Tolstack | Product Hunt | scheduled for 2026-12-29 |
+| Tolstack | TinyLaunch | waiting |
+| Vector Relay | Product Hunt | scheduled for 2027-01-06 |
+| Vector Relay | TinyLaunch | waiting |
+| Vow | TinyLaunch | waiting |
+| Who Threw | Product Hunt | scheduled for 2027-01-03 |
+| Who Threw | TinyLaunch | waiting |
