@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**28 listings of 8 projects on 22 places**, and 30 more waiting for an answer. Checked 11 Dec 2026.
+**28 listings of 8 projects on 22 places**, and 31 more waiting for an answer. Checked 12 Dec 2026.
 
 A line is here only when its page answered on that day, or when a list's maintainer merged the pull request. Kept by [ReachPilot](https://github.com/juw12/reachpilot), which opens every link once a day; the page is written again when a line changes.
 
@@ -95,6 +95,7 @@ A line is here only when its page answered on that day, or when a list's maintai
 | Kilat | [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages/pull/553) | pull request open |
 | Neon Coast | [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames/pull/95) | pull request open |
 | Nudge | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/4240) | issue open |
+| Precedent | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/645) | pull request open |
 | Precedent | [habitoai/awesome-mcp-servers](https://github.com/habitoai/awesome-mcp-servers/pull/398) | pull request open |
 | Precedent | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/19632) | pull request open |
 | Precedent | [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/9167) | pull request open |
