@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 108 pending listings and launches. Checked 12 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 113 pending listings and launches. Checked 14 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -120,12 +120,14 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Kilat | [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages/pull/553) | pull request open |
 | Kilat | Product Hunt | scheduled for 2026-12-30 |
 | Kilat | TinyLaunch | waiting |
+| Lahap | Product Hunt | scheduled for 2027-01-14 |
 | Lahap | TinyLaunch | waiting |
 | Lineup | Product Hunt | scheduled for 2026-12-18 |
 | Lineup | TinyLaunch | waiting |
 | Makerstall | [PeerPush](https://peerpush.com/p/makerstall-cc9ded8b) | queued |
 | Makerstall | [Product Hunt](https://www.producthunt.com/posts/makerstall) | reported live; awaiting page verification |
 | Makerstall | TinyLaunch | waiting |
+| Meetline | Product Hunt | scheduled for 2027-01-12 |
 | Meetline | TinyLaunch | waiting |
 | Mise | Product Hunt | scheduled for 2026-12-26 |
 | Mise | TinyLaunch | waiting |
@@ -137,6 +139,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Nongkrong | Product Hunt | scheduled for 2027-01-02 |
 | Nongkrong | TinyLaunch | waiting |
 | Nudge | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/4240) | issue open |
+| Nudge | Product Hunt | scheduled for 2027-01-11 |
 | Nudge | TinyLaunch | waiting |
 | Peakwise | TinyLaunch | waiting |
 | Precedent | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/645) | pull request open |
@@ -150,7 +153,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Retrace | [paulortiz199928/awesome-c2pa](https://github.com/paulortiz199928/awesome-c2pa/pull/10) | pull request open |
 | Retrace | Product Hunt | scheduled for 2026-12-22 |
 | Retrace | TinyLaunch | waiting |
-| Riak | Product Hunt | scheduled for 2026-12-12 |
+| Riak | [Product Hunt](https://www.producthunt.com/posts/riak-2) | reported live; awaiting page verification |
 | Riak | TinyLaunch | waiting |
 | Ruang | Product Hunt | scheduled for 2027-01-09 |
 | Ruang | TinyLaunch | waiting |
@@ -162,6 +165,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Spry | TinyLaunch | waiting |
 | Steward | Product Hunt | scheduled for 2026-12-23 |
 | Steward | TinyLaunch | waiting |
+| Tagalong | Product Hunt | scheduled for 2027-01-10 |
 | Tagalong | TinyLaunch | waiting |
 | Talos | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent/issues/641) | issue open |
 | Talos | [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1468) | pull request open |
@@ -172,7 +176,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Talos | [Product Hunt](https://www.producthunt.com/posts/talos-8) | reported live; awaiting page verification |
 | Talos | [TartarusAIDev/awesome-ai-coding-agents](https://github.com/TartarusAIDev/awesome-ai-coding-agents/pull/3) | pull request open |
 | Talos | TinyLaunch | waiting |
-| Teduh | Product Hunt | scheduled for 2026-12-13 |
+| Teduh | [Product Hunt](https://www.producthunt.com/posts/teduh) | reported live; awaiting page verification |
 | Teduh | TinyLaunch | waiting |
 | Telisik | Product Hunt | scheduled for 2026-12-28 |
 | Telisik | TinyLaunch | waiting |
@@ -184,6 +188,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Tolstack | TinyLaunch | waiting |
 | Vector Relay | Product Hunt | scheduled for 2027-01-06 |
 | Vector Relay | TinyLaunch | waiting |
+| Vow | Product Hunt | scheduled for 2027-01-13 |
 | Vow | TinyLaunch | waiting |
 | Who Threw | Product Hunt | scheduled for 2027-01-03 |
 | Who Threw | TinyLaunch | waiting |
