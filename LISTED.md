@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 112 pending listings and launches. Checked 15 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 17 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -79,11 +79,12 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 
 | Project | Where | State |
 |---|---|---|
+| Batam Uncle Says | Product Hunt | scheduled for 2027-01-16 |
 | Batam Uncle Says | TinyLaunch | waiting |
 | Bilas | Product Hunt | scheduled for 2026-12-20 |
 | Bilas | TinyLaunch | waiting |
 | Buddy | [PeerPush](https://peerpush.com/p/buddy-a6d7e7eb) | queued |
-| Buddy | Product Hunt | scheduled for 2026-12-16 |
+| Buddy | [Product Hunt](https://www.producthunt.com/posts/buddy-d581d2d7-19bb-4715-b445-4e2bb69ec3e7) | reported live; awaiting page verification |
 | Buddy | TinyLaunch | waiting |
 | Cairn | [brettkromkamp/awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management/pull/141) | pull request open |
 | Cairn | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/636) | pull request open |
@@ -93,10 +94,10 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Cairn | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/19607) | pull request open |
 | Cairn | TinyLaunch | waiting |
 | Earlystar | [PeerPush](https://peerpush.com/p/earlystar-120efcbb) | queued |
-| Earlystar | Product Hunt | scheduled for 2026-12-15 |
+| Earlystar | [Product Hunt](https://www.producthunt.com/posts/earlystar) | reported live; awaiting page verification |
 | Earlystar | TinyLaunch | waiting |
 | Gate | [PeerPush](https://peerpush.com/p/gate-2cf0ba2e) | queued |
-| Gate | Product Hunt | scheduled for 2026-12-14 |
+| Gate | [Product Hunt](https://www.producthunt.com/posts/gate-92) | reported live; awaiting page verification |
 | Gate | TinyLaunch | waiting |
 | Goalie | [EvanThomasLuke/Awesome-AI-Security-Skills](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills/issues/13) | issue open |
 | Goalie | [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security/pull/65) | pull request open |
@@ -130,6 +131,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Meetline | TinyLaunch | waiting |
 | Mise | Product Hunt | scheduled for 2026-12-26 |
 | Mise | TinyLaunch | waiting |
+| Morrow | Product Hunt | scheduled for 2027-01-15 |
 | Morrow | TinyLaunch | waiting |
 | Neon Coast | [PeerPush](https://peerpush.com/p/neon-coast-31acc548) | queued |
 | Neon Coast | Product Hunt | scheduled for 2026-12-19 |
@@ -140,6 +142,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Nudge | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub/issues/4240) | issue open |
 | Nudge | Product Hunt | scheduled for 2027-01-11 |
 | Nudge | TinyLaunch | waiting |
+| Peakwise | Product Hunt | scheduled for 2027-01-17 |
 | Peakwise | TinyLaunch | waiting |
 | Precedent | [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists/pull/645) | pull request open |
 | Precedent | [habitoai/awesome-mcp-servers](https://github.com/habitoai/awesome-mcp-servers/pull/398) | pull request open |
