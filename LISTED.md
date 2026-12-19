@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 18 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 19 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -123,7 +123,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Kilat | TinyLaunch | waiting |
 | Lahap | Product Hunt | scheduled for 2027-01-14 |
 | Lahap | TinyLaunch | waiting |
-| Lineup | Product Hunt | scheduled for 2026-12-18 |
+| Lineup | [Product Hunt](https://www.producthunt.com/posts/lineup-6) | reported live; awaiting page verification |
 | Lineup | TinyLaunch | waiting |
 | Makerstall | [PeerPush](https://peerpush.com/p/makerstall-cc9ded8b) | queued |
 | Makerstall | [Product Hunt](https://www.producthunt.com/posts/makerstall) | reported live; awaiting page verification |
