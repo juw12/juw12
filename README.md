@@ -7,6 +7,27 @@
   On the side I build offline-first tools and AI experiments, and I'm learning Fortran for CFD work.
 </p>
 
+## Featured
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://juw12.github.io/cairn/?demo=1"><img src="media/cairn.jpg" alt="Cairn: project notes in your Git repository" width="100%"></a><br>
+      <b>Cairn · Pick up where your last AI chat ended.</b><br>
+      Keep decisions and tasks in Markdown beside your code. Ask Claude, Cursor or Copilot why you made a change, even in a fresh chat.<br><br>
+      <b><a href="https://juw12.github.io/cairn/?demo=1">Try the Cairn demo →</a></b><br>
+      <sub><a href="https://github.com/juw12/cairn#readme">Source</a> · <a href="https://juw12.github.io/brain/">Example notes</a> · <a href="https://juw12.github.io/p/cairn/">Overview</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://juw12.github.io/buddy/"><img src="media/buddy.jpg" alt="Buddy: an on-screen guide for desktop apps" width="100%"></a><br>
+      <b>Buddy · See where to click next.</b><br>
+      Follow a task through unfamiliar work software, one click at a time. Dictate notes into any app, even when you’re offline.<br><br>
+      <b><a href="https://github.com/juw12/buddy/releases/latest">Download Buddy for Windows or Mac →</a></b><br>
+      <sub><a href="https://github.com/juw12/buddy#readme">Source</a> · <a href="https://github.com/juw12/buddy#on-an-android-phone">Android app</a> · <a href="https://juw12.github.io/buddy/">Overview</a></sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://juwenlie.pages.dev/"><b>Portfolio</b></a> ·
   <a href="https://linkedin.com/in/juwenlie"><b>LinkedIn</b></a> ·
@@ -46,23 +67,9 @@
   </tr>
 </table>
 
-## Featured
-
-<sub>Ranked by how solid each project is: test suites, shipped releases and downloads, a working live demo and commit history.</sub>
+### More featured projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://juw12.github.io/cairn/?demo=1"><img src="media/cairn.jpg" alt="Cairn: a second brain that lives inside your repo" width="100%"></a><br>
-      <b><a href="https://juw12.github.io/cairn/?demo=1">Cairn</a></b>: A second brain that lives inside your repo: ideas, decisions and tasks as plain Markdown next to the code. Claude, Cursor or Copilot search and update it over MCP, a live dashboard shows your AI coding sessions, and your phone pairs by QR and stays in sync. <code>cairn doctor</code> checks that an AI assistant starting with no memory can find its way in it. A desktop app for Windows and Mac, an Android app, and the web app on an iPhone's home screen. Works with Obsidian; zero dependencies.<br>
-      <sub><a href="https://juw12.github.io/cairn/?demo=1">Live demo</a> · <a href="https://juw12.github.io/brain/">My public brain</a> · <a href="https://juw12.github.io/p/cairn/">Landing page</a> · 60 test files · <a href="https://github.com/juw12/cairn#readme">README</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://juw12.github.io/buddy/"><img src="media/buddy.jpg" alt="Buddy" width="100%"></a><br>
-      <b><a href="https://juw12.github.io/buddy/">Buddy</a></b>: Guides new factory engineers through PLM, SRM and ERP screens click by click, or clicks for them. Types what you say into any app, offline, in 15 language choices (4.9% English word errors vs 37% for Windows speech). Your other AI agents (OpenCode, Claude Code, Codex) show up as named pointers and can click and type on screen through it, several at once. On Windows a window that a scheduled task or an AI app opens gets a named pointer too, and a pointer follows a program's clicks and typing in every app, on Windows and on a Mac. Runs on local models and asks before risky actions.<br>
-      <sub><a href="https://github.com/juw12/buddy/releases/latest">Download</a> · <a href="https://juw12.github.io/buddy/">Landing page</a> · 27 test files · <a href="https://github.com/juw12/buddy#readme">README</a> · <a href="https://github.com/juw12/buddy#on-an-android-phone">Android app</a></sub>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/morrow/"><img src="media/morrow.jpg" alt="Morrow: a morning newspaper for markets, AI and chips, robotics, space and tech" width="100%"></a><br>
