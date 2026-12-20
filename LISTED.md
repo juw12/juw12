@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 19 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 20 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -135,7 +135,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Morrow | Product Hunt | scheduled for 2027-01-15 |
 | Morrow | TinyLaunch | waiting |
 | Neon Coast | [PeerPush](https://peerpush.com/p/neon-coast-31acc548) | queued |
-| Neon Coast | Product Hunt | scheduled for 2026-12-19 |
+| Neon Coast | [Product Hunt](https://www.producthunt.com/posts/neon-coast) | reported live; awaiting page verification |
 | Neon Coast | [proyecto26/awesome-jsgames](https://github.com/proyecto26/awesome-jsgames/pull/95) | pull request open |
 | Neon Coast | TinyLaunch | waiting |
 | Nongkrong | Product Hunt | scheduled for 2027-01-02 |
