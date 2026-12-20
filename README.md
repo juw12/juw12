@@ -411,7 +411,11 @@
       <b><a href="https://juw12.github.io/riak/">Riak</a></b>: A cozy aquarium you look after a few minutes a day: real nitrogen-cycle water care, 47 hand-drawn species, flick-to-cast fishing in nine illustrated places with tournaments and quests, a greenhouse, breeding and a coral reef lab. Free, offline, English and Bahasa Indonesia. <a href="https://github.com/juw12/riak#get-it-on-your-device">Windows, Mac and Android apps</a>.<br>
       <sub><a href="https://juw12.github.io/riak/">Play</a> · <a href="https://juw12.github.io/p/riak/">Landing page</a> · <a href="https://github.com/juw12/riak#readme">README</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://juw12.github.io/chromatica/"><img src="media/chromatica.jpg" alt="Chromatica" width="100%"></a><br>
+      <b><a href="https://juw12.github.io/chromatica/">Chromatica</a></b>: A calm 3D story game about finding your colour: walk three story roads with companions, look through colour Lenses, reach people caught in their colour's shadow, and get an Aura card made from your choices. Free, offline, English and Bahasa Indonesia.<br>
+      <sub><a href="https://juw12.github.io/chromatica/">Play</a> · <a href="https://github.com/juw12/chromatica#readme">README</a> · <a href="https://github.com/juw12/chromatica/blob/main/CHANGELOG.md">Changelog</a></sub>
+    </td>
   </tr>
 </table>
 
