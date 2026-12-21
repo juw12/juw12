@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 20 Dec 2026.
+**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 21 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -81,7 +81,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 |---|---|---|
 | Batam Uncle Says | Product Hunt | scheduled for 2027-01-16 |
 | Batam Uncle Says | TinyLaunch | waiting |
-| Bilas | Product Hunt | scheduled for 2026-12-20 |
+| Bilas | [Product Hunt](https://www.producthunt.com/posts/bilas) | reported live; awaiting page verification |
 | Bilas | TinyLaunch | waiting |
 | Buddy | [PeerPush](https://peerpush.com/p/buddy-a6d7e7eb) | queued |
 | Buddy | [Product Hunt](https://www.producthunt.com/posts/buddy-d581d2d7-19bb-4715-b445-4e2bb69ec3e7) | reported live; awaiting page verification |
