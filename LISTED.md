@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 22 places**, and 115 pending listings and launches. Checked 21 Dec 2026.
+**30 listings of 8 projects on 23 places**, and 114 pending listings and launches. Checked 22 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -35,6 +35,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Where | What it is | Since | Note |
 |---|---|---|---|
 | [LLMSecurity/awesome-agent-skills-security](https://github.com/LLMSecurity/awesome-agent-skills-security) | curated list | 23 Nov 2026 | [pull request merged](https://github.com/LLMSecurity/awesome-agent-skills-security/pull/121) |
+| [muellerberndt/awesome-ai-security](https://github.com/muellerberndt/awesome-ai-security) | curated list | 21 Dec 2026 | [pull request merged](https://github.com/muellerberndt/awesome-ai-security/pull/85) |
 | [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | curated list | 8 Dec 2026 | [pull request merged](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/318) |
 | [PeerPush](https://peerpush.com/p/goalie-1c173c4b) | launch site | 8 Dec 2026 |  |
 | [PyPI](https://pypi.org/project/agent-goalie/) | package index | seen 11 Dec 2026 | pip install agent-goalie |
@@ -101,7 +102,6 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Gate | TinyLaunch | waiting |
 | Goalie | [EvanThomasLuke/Awesome-AI-Security-Skills](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills/issues/13) | issue open |
 | Goalie | [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security/pull/65) | pull request open |
-| Goalie | [muellerberndt/awesome-ai-security](https://github.com/muellerberndt/awesome-ai-security/pull/85) | pull request open |
 | Goalie | [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security/pull/683) | pull request open |
 | Goalie | [Product Hunt](https://www.producthunt.com/posts/goalie-8fdac32c-bc0d-4f60-988b-07fa00ef7725) | reported live; awaiting page verification |
 | Goalie | [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security/pull/207) | pull request open |
