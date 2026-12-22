@@ -116,7 +116,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Inti | TinyLaunch | waiting |
 | Jepret | Product Hunt | scheduled for 2027-01-08 |
 | Jepret | TinyLaunch | waiting |
-| Kemudi | Product Hunt | scheduled for 2026-12-21 |
+| Kemudi | [Product Hunt](https://www.producthunt.com/posts/kemudi) | reported live; awaiting page verification |
 | Kemudi | TinyLaunch | waiting |
 | Kilat | [ChessMax/awesome-programming-languages](https://github.com/ChessMax/awesome-programming-languages/pull/553) | pull request open |
 | Kilat | Product Hunt | scheduled for 2026-12-30 |
