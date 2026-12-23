@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**30 listings of 8 projects on 23 places**, and 114 pending listings and launches. Checked 22 Dec 2026.
+**29 listings of 8 projects on 23 places**, and 114 pending listings and launches. Checked 23 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -24,7 +24,6 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 |---|---|---|---|
 | [Glama](https://glama.ai/mcp/servers/juw12/precedent) | MCP directory | 13 Nov 2026 | tool score A |
 | [M8ven Trust Index](https://m8ven.ai/mcp/juw12/precedent) | MCP directory | 13 Nov 2026 | grade B |
-| [MCP Toplist](https://mcptoplist.com/server/io.github.juw12%2Fprecedent) | MCP directory | seen 11 Dec 2026 | picked it up from the registry by itself; found 11 Dec 2026 |
 | [mcp.so](https://mcp.so/server/precedent/juw12) | MCP directory | seen 11 Dec 2026 |  |
 | [mcpservers.org](https://mcpservers.org/servers/juw12/precedent) | MCP directory | 13 Nov 2026 |  |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.juw12/precedent) | MCP registry | 13 Nov 2026 | io.github.juw12/precedent |
@@ -154,7 +153,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Retrace | [doanbactam/awesome-stable-diffusion](https://github.com/doanbactam/awesome-stable-diffusion/pull/28) | pull request open |
 | Retrace | [osintshifu/awesome-osint-repos](https://github.com/osintshifu/awesome-osint-repos/issues/27) | issue open |
 | Retrace | [paulortiz199928/awesome-c2pa](https://github.com/paulortiz199928/awesome-c2pa/pull/10) | pull request open |
-| Retrace | Product Hunt | scheduled for 2026-12-22 |
+| Retrace | [Product Hunt](https://www.producthunt.com/posts/retrace-6) | reported live; awaiting page verification |
 | Retrace | TinyLaunch | waiting |
 | Riak | [Product Hunt](https://www.producthunt.com/posts/riak-2) | reported live; awaiting page verification |
 | Riak | TinyLaunch | waiting |
