@@ -19,11 +19,11 @@
       <sub><a href="https://github.com/juw12/cairn#readme">Source</a> · <a href="https://juw12.github.io/brain/">Example notes</a> · <a href="https://juw12.github.io/p/cairn/">Overview</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://juw12.github.io/buddy/"><img src="media/buddy.jpg" alt="Buddy: an on-screen guide for desktop apps" width="100%"></a><br>
-      <b>Buddy · See where to click next.</b><br>
-      Follow a task through unfamiliar work software, one click at a time. Dictate notes into any app, even when you’re offline.<br><br>
-      <b><a href="https://github.com/juw12/buddy/releases/latest">Download Buddy for Windows or Mac →</a></b><br>
-      <sub><a href="https://github.com/juw12/buddy#readme">Source</a> · <a href="https://github.com/juw12/buddy#on-an-android-phone">Android app</a> · <a href="https://juw12.github.io/buddy/">Overview</a></sub>
+      <a href="https://juw12.github.io/morrow/"><img src="media/morrow.jpg" alt="Morrow: a morning newspaper for markets, AI and chips, robotics, space and tech" width="100%"></a><br>
+      <b>Morrow · Hundreds of headlines, one edition.</b><br>
+      Markets, AI and chips, robotics, space and tech, merged from several outlets, with a brief on top and a stock desk with live prices and alerts.<br><br>
+      <b><a href="https://juw12.github.io/morrow/">Read today’s edition →</a></b><br>
+      <sub><a href="https://github.com/juw12/morrow#readme">Source</a> · <a href="https://t.me/morrowbrief">Daily brief on Telegram</a> · <a href="https://juw12.github.io/p/morrow/">Overview</a></sub>
     </td>
   </tr>
 </table>
@@ -72,9 +72,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://juw12.github.io/morrow/"><img src="media/morrow.jpg" alt="Morrow: a morning newspaper for markets, AI and chips, robotics, space and tech" width="100%"></a><br>
-      <b><a href="https://juw12.github.io/morrow/">Morrow</a></b>: A morning newspaper for markets, AI and chips, robotics, space and tech. Stories from several outlets merged into one, the Brief on top, and a stock desk with live prices and alerts. Light, Dark and Neo themes. Morrow Brief is its daily digest on Telegram, one message at 08:00 Jakarta time with every story and its outlets: channel <a href="https://t.me/morrowbrief">@morrowbrief</a>, bot <a href="https://t.me/Morrow_brief_bot">@Morrow_brief_bot</a>. <a href="https://github.com/juw12/morrow#get-it-on-your-device">Windows, Mac and Android apps</a>.<br>
-      <sub><a href="https://juw12.github.io/morrow/">Live demo</a> · <a href="https://github.com/juw12/morrow/releases/latest">Download</a> · <a href="https://juw12.github.io/p/morrow/">Landing page</a> · 16 test files · <a href="https://github.com/juw12/morrow#readme">README</a></sub>
+      <a href="https://juw12.github.io/buddy/"><img src="media/buddy.jpg" alt="Buddy: an on-screen guide for desktop apps" width="100%"></a><br>
+      <b><a href="https://juw12.github.io/buddy/">Buddy</a></b>: See where to click next: follow a task through unfamiliar work software, one click at a time, and dictate notes into any app, even when you’re offline. <a href="https://github.com/juw12/buddy#on-an-android-phone">Android app</a>.<br>
+      <sub><a href="https://juw12.github.io/buddy/">Live demo</a> · <a href="https://github.com/juw12/buddy/releases/latest">Download</a> · 27 test files · <a href="https://github.com/juw12/buddy#readme">README</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://juw12.github.io/goalie/"><img src="media/goalie.jpg" alt="Goalie: check AI agent skills and MCP servers before you trust them" width="100%"></a><br>
