@@ -533,5 +533,20 @@
   "name": "Pocket Pet",
   "landing": "https://juw12.github.io/p/pocket-pet/",
   "readme": "https://github.com/juw12/pocket-pet#readme"
+ },
+ "https://github.com/juw12/chromatica": {
+  "name": "Chromatica",
+  "landing": "https://juw12.github.io/p/chromatica/",
+  "readme": "https://github.com/juw12/chromatica#readme"
+ },
+ "https://github.com/juw12/sunting": {
+  "name": "Sunting",
+  "landing": "https://juw12.github.io/p/sunting/",
+  "readme": "https://github.com/juw12/sunting#readme"
+ },
+ "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course": {
+  "name": "Tolerance Stack-Up Course",
+  "landing": "https://juw12.github.io/p/stackup-course/",
+  "readme": "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course"
  }
 }
