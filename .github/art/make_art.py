@@ -152,7 +152,7 @@ LABELS = {
     "board": "main board", "cell": "cell", "upper_shell": "upper shell",
 }
 HEADER_ALT = (
-    "Juwen Lie, R&amp;D mechanical engineer in Batam, Indonesia. Hardware engineer who also ships software. "
+    "Juwen Lie, R&amp;D mechanical engineer in Batam, Indonesia. Cameras by day, my own products after work. "
     "Beside the name: an exploded line drawing of Thrum, an open health band design, projected from its CAD file."
 )
 
@@ -178,8 +178,8 @@ def header_wide(view, colours, faces):
     x = 38
     out += fill_path(faces["mono_bold"].text("R&D MECHANICAL ENGINEER", x + 2, 66, 11.5, 1.5)[0], colours["accent"])
     out += fill_path(faces["display"].text("Juwen Lie", x, 130, 70, -0.6)[0], colours["ink"])
-    out += fill_path(faces["body"].text("Hardware engineer who", x + 2, 166, 21)[0], colours["ink"])
-    out += fill_path(faces["body"].text("also ships software.", x + 2, 193, 21)[0], colours["ink"])
+    out += fill_path(faces["body"].text("Cameras by day,", x + 2, 166, 21)[0], colours["ink"])
+    out += fill_path(faces["body"].text("my own products after work.", x + 2, 193, 21)[0], colours["ink"])
     # the title block of the sheet
     top, bottom = 256, height - 11
     cells = [
@@ -201,8 +201,8 @@ def header_phone(view, colours, faces):
     out += MOTION + sheet(width, height, colours, 9)
     out += fill_path(faces["mono_bold"].text("R&D MECHANICAL ENGINEER", 25, 41, 11.4, 1.2)[0], colours["accent"])
     out += fill_path(faces["display"].text("Juwen Lie", 23, 94, 58, -0.5)[0], colours["ink"])
-    out += fill_path(faces["body"].text("Hardware engineer who", 25, 124, 19)[0], colours["ink"])
-    out += fill_path(faces["body"].text("also ships software.", 25, 148, 19)[0], colours["ink"])
+    out += fill_path(faces["body"].text("Cameras by day,", 25, 124, 19)[0], colours["ink"])
+    out += fill_path(faces["body"].text("my own products after work.", 25, 148, 19)[0], colours["ink"])
     drawing, _ = exploded(view, (-52, -33, -14.5, 6, 24, 48), (20, 160, 300, 124), colours, 0.7)
     out += f'<g stroke-linecap="round" stroke-linejoin="round">{drawing}</g>'
     out += f'<rect x="9" y="293" width="{width - 18}" height="28" fill="{colours["bg"]}" stroke="{colours["line"]}"/>'
