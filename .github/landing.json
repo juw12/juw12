@@ -240,7 +240,7 @@
   "readme": "https://github.com/juw12/projects/tree/add/etsy-prompts-product/apps/building/etsy-prompts-product#readme"
  },
  "https://github.com/juw12/tools": {
-  "name": "Tools",
+  "name": "Toolsmith",
   "landing": "https://juw12.github.io/p/tools/",
   "readme": "https://github.com/juw12/tools#readme"
  },
@@ -355,7 +355,7 @@
   "readme": "https://github.com/juw12/mise#readme"
  },
  "https://github.com/juw12/skills": {
-  "name": "Skills",
+  "name": "Agent skills",
   "landing": "https://juw12.github.io/p/skills/",
   "readme": "https://github.com/juw12/skills#readme"
  },
@@ -369,10 +369,10 @@
   "landing": "https://juw12.github.io/p/cfd-wave-schemes/",
   "readme": "https://github.com/juw12/cfd-wave-schemes#readme"
  },
- "https://github.com/juw12/goalie": {
+ "https://github.com/juw12/hexbane": {
   "name": "Goalie",
   "landing": "https://juw12.github.io/p/hexbane/",
-  "readme": "https://github.com/juw12/goalie#readme"
+  "readme": "https://github.com/juw12/hexbane#readme"
  },
  "https://github.com/juw12/reda": {
   "name": "Reda",
@@ -465,7 +465,7 @@
   "readme": "https://github.com/juw12/titip#readme"
  },
  "https://github.com/juw12/kemudi": {
-  "name": "Kemudi",
+  "name": "kemudi",
   "landing": "https://juw12.github.io/p/kemudi/",
   "readme": "https://github.com/juw12/kemudi#readme"
  },
@@ -485,7 +485,7 @@
   "readme": "https://github.com/juw12/vector-relay#readme"
  },
  "https://github.com/juw12/themes": {
-  "name": "Themes",
+  "name": "themes",
   "landing": "https://juw12.github.io/p/themes/",
   "readme": "https://github.com/juw12/themes#readme"
  },
@@ -493,16 +493,6 @@
   "name": "Open Problems Lab",
   "landing": "https://juw12.github.io/p/open-problems-lab/",
   "readme": "https://github.com/juw12/open-problems-lab#readme"
- },
- "https://github.com/juw12/talos": {
-  "name": "Talos",
-  "landing": "https://juw12.github.io/talos/",
-  "readme": "https://github.com/juw12/talos#readme"
- },
- "https://github.com/juw12/hexbane": {
-  "name": "Goalie",
-  "landing": "https://juw12.github.io/p/hexbane/",
-  "readme": "https://github.com/juw12/hexbane#readme"
  },
  "https://github.com/juw12/neon-coast": {
   "name": "Neon Coast",
@@ -529,8 +519,18 @@
   "landing": "https://juw12.github.io/p/selfbuilt-report-demo/",
   "readme": "https://github.com/juw12/selfbuilt-report-demo#readme"
  },
+ "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course": {
+  "name": "Tolerance Stack-Up Course",
+  "landing": "https://juw12.github.io/p/stackup-course/",
+  "readme": "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course"
+ },
+ "https://github.com/juw12/sunting": {
+  "name": "Sunting",
+  "landing": "https://juw12.github.io/p/sunting/",
+  "readme": "https://github.com/juw12/sunting#readme"
+ },
  "https://github.com/juw12/pocket-pet": {
-  "name": "Pocket Pet",
+  "name": "Clink",
   "landing": "https://juw12.github.io/p/pocket-pet/",
   "readme": "https://github.com/juw12/pocket-pet#readme"
  },
@@ -539,14 +539,14 @@
   "landing": "https://juw12.github.io/p/chromatica/",
   "readme": "https://github.com/juw12/chromatica#readme"
  },
- "https://github.com/juw12/sunting": {
-  "name": "Sunting",
-  "landing": "https://juw12.github.io/p/sunting/",
-  "readme": "https://github.com/juw12/sunting#readme"
+ "https://github.com/juw12/goalie": {
+  "name": "Goalie",
+  "landing": "https://juw12.github.io/p/hexbane/",
+  "readme": "https://github.com/juw12/goalie#readme"
  },
- "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course": {
-  "name": "Tolerance Stack-Up Course",
-  "landing": "https://juw12.github.io/p/stackup-course/",
-  "readme": "https://github.com/juw12/juw12.github.io/tree/main/p/stackup-course"
+ "https://github.com/juw12/talos": {
+  "name": "Talos",
+  "landing": "https://juw12.github.io/talos/",
+  "readme": "https://github.com/juw12/talos#readme"
  }
 }
