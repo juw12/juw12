@@ -1,0 +1,36 @@
+[
+  {
+    "id": "header",
+    "model": "thrum",
+    "view": {
+      "tilt": 58,
+      "turn": 28,
+      "axis_angle": 7
+    }
+  },
+  {
+    "id": "thrum_tile",
+    "model": "thrum",
+    "view": {
+      "tilt": 52,
+      "turn": -35,
+      "axis_angle": 90
+    }
+  },
+  {
+    "id": "clink_tile",
+    "model": "clink",
+    "view": {
+      "yaw": -26,
+      "pitch": 14
+    }
+  },
+  {
+    "id": "earshot_tile",
+    "model": "earshot",
+    "view": {
+      "yaw": 30,
+      "pitch": 12
+    }
+  }
+]

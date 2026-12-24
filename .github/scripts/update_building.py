@@ -1,22 +1,20 @@
-"""Keep the "Building" section of the profile README live.
+"""Keep the project lists of the profile README short, uniform and current.
 
-For every bullet between the BUILDING markers, look up the latest commit of the
-project's source (a whole repo, or a folder inside a monorepo such as
-juw12/projects/apps/haru) and append a one-line activity status.
+Between the BUILDING markers every project is one bullet:
 
-The order is hand-ranked (grouped under type headings, most solid first inside each) and is
-never changed here: only the status line (between <!--live--> markers) is managed. New bullets are picked up
-automatically as long as they contain a "Source" badge linking to GitHub.
+    - **[Name](live page)**: one short sentence. <sub>[about](landing page) · [code](https://github.com/...#readme)</sub>
 
-A bullet may also hold <!--release-->...<!--/release-->. That part is rewritten to the newest GitHub
-release of the bullet's source ("Newest release [v1.2.3](link): what the release title says."), so a
-release shows up here without anyone editing the README. Bullets without the marker are left alone.
+A new project may also be added in the old form (a Source badge, a long text, several links): this script
+rewrites it to the form above. The page once grew to 105 KB because every update added a sentence; details
+belong on the landing page and in the project's own README.
 
-Every status line is plain text (no emoji) and starts with two ways to read about
-the project: "Landing page" (a marketing page from .github/landing.json, a copy of
-https://juw12.github.io/p/landing.json) and "README" (the source's README).
+What it does, and nothing else:
+  1. tidies every bullet between the markers (never adds, removes or reorders one);
+  2. writes the names of a group's projects behind its title, so a closed group still shows what is in it;
+  3. fills the line between the RELEASES markers with the newest numbered releases of the listed repos.
 
-Standard library only. Run locally with:  python .github/scripts/update_building.py
+"about" comes from .github/landing.json (a copy of https://juw12.github.io/p/landing.json).
+Standard library only.  Run:  python .github/scripts/update_building.py [--selftest]
 """
 
 from __future__ import annotations
@@ -27,178 +25,174 @@ import os
 import re
 import sys
 import urllib.error
-import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-README = Path(__file__).resolve().parents[2] / "README.md"
-START = "<!-- BUILDING:START -->"
-END = "<!-- BUILDING:END -->"
-CAPTION = (
-    "<sub><!--caption-->Grouped by type; inside each group the most solid projects "
-    "(tests, releases, a working demo) come first. Activity refreshes automatically every 2 hours.</sub>"
-)
+ROOT = Path(__file__).resolve().parents[2]
+README, LANDING = ROOT / "README.md", ROOT / ".github" / "landing.json"
+START, END = "<!-- BUILDING:START -->", "<!-- BUILDING:END -->"
+RELEASES = re.compile(r"(<!-- RELEASES:START -->).*?(<!-- RELEASES:END -->)", re.S)
+OWNER, LONGEST, SHOWN, MAX_AGE = "juw12", 130, 4, dt.timedelta(days=30)
 
-STATUS_RE = re.compile(r"<br><sub><!--live-->.*?<!--/live--></sub>")
-RELEASE_RE = re.compile(r"<!--release-->.*?<!--/release-->")
-SOURCE_RE = re.compile(r"\[!\[Source\]\([^)]*\)\]\((https://github\.com/[^)\s]+)\)")
-API_ROOT = "https://api.github.com"
-LANDING_FILE = Path(__file__).resolve().parents[1] / "landing.json"
-
-
-def load_landings() -> dict[str, str]:
-    """Normalized source URL -> landing page URL (empty if the manifest is missing)."""
-    try:
-        manifest = json.loads(LANDING_FILE.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
-    return {normalize(source): entry["landing"] for source, entry in manifest.items() if entry.get("landing")}
+BULLET = re.compile(r"^- \*\*\[(?P<name>[^\]]+)\]\((?P<url>[^)\s]+)\)\*\*(?P<rest>.*)$")
+BADGE = re.compile(r"\[!\[[^\]]*\]\([^)]*\)\]\((?P<link>[^)\s]+)\)")
+CODE = re.compile(r"(https://github\.com/[\w.-]+/[\w.-]+(?:/tree/[^)\s\"#]+)?)#readme")
+TAIL = re.compile(r"\s*(?:<br>)?\s*<sub>.*?</sub>\s*$")
+SUMMARY = re.compile(r"^(<summary><b>[^<]+</b>).*(</summary>)$")
+FEATURED = re.compile(r"^### \[(?P<name>[^\]]+)\]\([^)]+\)\n(?P<body>.*?)(?=^#|\Z)", re.M | re.S)
+VERSION = re.compile(r"^v?(\d+(?:\.\d+)*)$")
 
 
-def normalize(url: str) -> str:
-    return url.lower().rstrip("/")
+def visible(text: str) -> str:
+    """The text a reader sees: link addresses and code ticks do not count."""
+    return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text).replace("`", "")
 
 
-def view_links(source_url: str | None, landings: dict[str, str]) -> str:
-    """'Landing page · README' for a bullet, or '' when it has no source."""
-    if not source_url:
-        return ""
-    links = []
-    landing = landings.get(normalize(source_url))
-    if landing:
-        links.append(f"[Landing page]({landing})")
-    links.append(f"[README]({source_url}#readme)")
-    return " · ".join(links)
+def shorten(text: str) -> str:
+    """Whole sentences up to LONGEST visible characters; one longer sentence is cut between two words."""
+    text = " ".join(text.split())
+    if len(visible(text)) <= LONGEST:
+        return text
+    kept = ""
+    for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z\[`\"])", text):
+        if len(visible(f"{kept} {sentence}".strip())) > LONGEST:
+            break
+        kept = f"{kept} {sentence}".strip()
+    if kept:
+        return kept
+    words = visible(text)[: LONGEST - 1].rsplit(" ", 1)[0].rstrip(" ,;:(")
+    return words + "…"
 
 
-def api(path: str):
-    headers = {"Accept": "application/vnd.github+json", "User-Agent": "juw12-profile-building"}
-    token = os.environ.get("GITHUB_TOKEN")
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    request = urllib.request.Request(API_ROOT + path, headers=headers)
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)
+def tidy(line: str, landings: dict[str, str]) -> str:
+    """One bullet in the standard form; a line that is not a project bullet comes back unchanged."""
+    bullet = BULLET.match(line.rstrip())
+    if not bullet:
+        return line
+    rest = bullet["rest"]
+    code = CODE.search(rest)
+    badge = next((match["link"] for match in BADGE.finditer(rest) if match["link"].startswith("https://github.com/")), "")
+    source = code[1] if code else badge
+    text = shorten(BADGE.sub("", TAIL.sub("", rest)).strip().lstrip(":").strip())
+    about = landings.get(source.lower().rstrip("/"), "")
+    links = [f"[about]({about})"] if about and about.rstrip("/") != bullet["url"].rstrip("/") else []
+    links += [f"[code]({source}#readme)"] if source else []
+    tail = f" <sub>{' · '.join(links)}</sub>" if links else ""
+    return f"- **[{bullet['name']}]({bullet['url']})**: {text}{tail}"
 
 
-def parse_source(url: str) -> tuple[str, str, str | None, str]:
-    """github.com/owner/repo[/tree/branch/sub/path] -> (owner, repo, branch, path)."""
-    parts = urllib.parse.urlparse(url).path.strip("/").split("/")
-    owner, repo = parts[0], parts[1]
-    if len(parts) > 3 and parts[2] == "tree":
-        return owner, repo, parts[3], "/".join(parts[4:])
-    return owner, repo, None, ""
-
-
-def fetch_activity(source: tuple[str, str, str | None, str], now: dt.datetime) -> dict | None:
-    owner, repo, branch, path = source
-    params = {"per_page": 1}
-    if branch:
-        params["sha"] = branch
-    if path:
-        params["path"] = path
-    latest = api(f"/repos/{owner}/{repo}/commits?{urllib.parse.urlencode(params)}")
-    if not latest:
-        return None
-    week_params = dict(params, per_page=100, since=(now - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    recent = api(f"/repos/{owner}/{repo}/commits?{urllib.parse.urlencode(week_params)}")
-    commit = latest[0]
-    return {
-        "date": dt.datetime.fromisoformat(commit["commit"]["committer"]["date"].replace("Z", "+00:00")),
-        "message": commit["commit"]["message"].splitlines()[0].strip(),
-        "url": commit["html_url"],
-        "week": len(recent),
-    }
-
-
-def fetch_release(source: tuple[str, str, str | None, str]) -> str | None:
-    """The managed release sentence for a source, or None when the repo has no release (the old text stays)."""
-    owner, repo, _, _ = source
-    try:
-        release = api(f"/repos/{owner}/{repo}/releases/latest")
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
-    # Release titles look like "Goalie v0.4.10: short encoded text is decoded too": keep what follows the colon.
-    name = (release.get("name") or "").strip()
-    headline = name.split(": ", 1)[1].rstrip(".") if ": " in name else ""
-    sentence = f"Newest release [{release['tag_name']}]({release['html_url']})"
-    if headline:
-        sentence += f": {headline}"
-    return f"<!--release-->{sentence}.<!--/release-->"
-
-
-def status_line(info: dict | None, now: dt.datetime, links: str = "") -> str:
-    parts = [links] if links else []
-    if info:
-        # Plain text only (no emoji): the date links to the latest commit.
-        date = f"{info['date']:%b} {info['date'].day}"
-        week = info["week"]
-        if week == 0:
-            week_text = "quiet this week"
-        else:
-            week_text = f"{'100+' if week >= 100 else week} commit{'' if week == 1 else 's'} this week"
-        parts.append(f"Updated [{date}]({info['url']}) · {week_text}")
-    if not parts:
-        return ""
-    return f"<br><sub><!--live-->{' · '.join(parts)}<!--/live--></sub>"
-
-
-def update(readme_text: str, now: dt.datetime) -> str:
-    if START not in readme_text or END not in readme_text:
-        raise SystemExit(f"Markers {START} / {END} not found in README.md")
-    head, rest = readme_text.split(START, 1)
+def tidy_lists(readme: str, landings: dict[str, str]) -> str:
+    if START not in readme or END not in readme:
+        raise SystemExit(f"{START} and {END} are missing in README.md")
+    head, rest = readme.split(START, 1)
     body, tail = rest.split(END, 1)
-
-    # Keep every line in place (tier headings, blank lines, bullets); drop only the old caption.
-    lines = [line for line in body.strip("\n").splitlines() if "<!--caption-->" not in line]
-    while lines and not lines[0].strip():
-        lines.pop(0)
-
-    landings = load_landings()
-    bullet_rows = []
+    lines = [tidy(line, landings) for line in body.split("\n")]
     for index, line in enumerate(lines):
-        if line.startswith("- "):
-            bullet = STATUS_RE.sub("", line).rstrip()
-            match = SOURCE_RE.search(bullet)
-            source = parse_source(match.group(1)) if match else None
-            link = view_links(match.group(1) if match else None, landings)
-            bullet_rows.append((index, bullet, source, link))
+        title = SUMMARY.match(line)
+        if not title:
+            continue
+        names = []
+        for later in lines[index + 1:]:
+            if later.startswith("</details>"):
+                break
+            bullet = BULLET.match(later)
+            if bullet:
+                names.append(bullet["name"])
+        lines[index] = f"{title[1]}<br><sub>{', '.join(names)}</sub>{title[2]}"
+    return head + START + "\n".join(lines) + END + tail
 
-    unique_sources = sorted({source for _, _, source, _ in bullet_rows if source}, key=str)
-    # Look up all sources in parallel; any failure propagates and aborts the whole update.
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        activity = dict(zip(unique_sources, pool.map(lambda source: fetch_activity(source, now), unique_sources)))
 
-    for index, bullet, source, link in bullet_rows:
-        if source and RELEASE_RE.search(bullet):
-            release = fetch_release(source)
-            if release:
-                bullet = RELEASE_RE.sub(lambda _match: release, bullet)
-        info = activity.get(source) if source else None
-        lines[index] = bullet + status_line(info, now, link)
+def listed_repos(readme: str) -> dict[str, str]:
+    """{owner/repo in lower case: the name the profile gives it}. Folders of a monorepo are left out."""
+    blocks = [(item["name"], item["body"]) for item in FEATURED.finditer(readme)]
+    blocks += [(bullet["name"], bullet["rest"]) for bullet in map(BULLET.match, readme.split("\n")) if bullet]
+    found = {}
+    for name, block in blocks:
+        code = CODE.search(block)
+        if code and "/tree/" not in code[1]:
+            found.setdefault(code[1].removeprefix("https://github.com/").lower(), name)
+    return found
 
-    section = "\n".join([START, CAPTION, "", *lines, END])
-    return head + section + tail
+
+def ask_github() -> list[dict]:
+    query = (
+        '{user(login:"%s"){repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,'
+        "orderBy:{field:PUSHED_AT,direction:DESC}){nodes{nameWithOwner isArchived "
+        "releases(first:8,orderBy:{field:CREATED_AT,direction:DESC}){nodes{tagName url publishedAt isDraft isPrerelease}}}}}}" % OWNER
+    )
+    request = urllib.request.Request(
+        "https://api.github.com/graphql", data=json.dumps({"query": query}).encode(),
+        headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "User-Agent": "juw12-profile"},
+    )
+    with urllib.request.urlopen(request, timeout=40) as response:
+        return json.load(response)["data"]["user"]["repositories"]["nodes"]
+
+
+def release_line(repos: list[dict], names: dict[str, str], now: dt.datetime) -> str:
+    """The newest numbered release of each listed repo, newest first; empty when nothing came out lately."""
+    newest = []
+    for repo in repos:
+        name = names.get(repo["nameWithOwner"].lower())
+        numbered = [release for release in repo["releases"]["nodes"] if VERSION.match(release["tagName"]) and not release["isDraft"] and not release["isPrerelease"] and release["publishedAt"]]
+        if name and numbered and not repo["isArchived"]:
+            latest = max(numbered, key=lambda release: release["publishedAt"])
+            newest.append((latest["publishedAt"], name, VERSION.match(latest["tagName"])[1], latest["url"]))
+    parts = []
+    for published, name, version, url in sorted(newest, reverse=True)[:SHOWN]:
+        day = dt.datetime.fromisoformat(published.replace("Z", "+00:00"))
+        if now - day <= MAX_AGE:
+            parts.append(f"[{name} {version}]({url}) ({day.day} {day:%b})")
+    return "Latest releases: " + " · ".join(parts) if parts else ""
 
 
 def main() -> None:
-    now = dt.datetime.now(dt.timezone.utc)
     original = README.read_text(encoding="utf-8")
-    try:
-        updated = update(original, now)
-    except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as error:
-        # All-or-nothing: never write a half-updated section.
-        print(f"Skipping update, GitHub lookup failed: {error}", file=sys.stderr)
-        return
+    manifest = json.loads(LANDING.read_text(encoding="utf-8")) if LANDING.exists() else {}
+    landings = {source.lower().rstrip("/"): entry["landing"] for source, entry in manifest.items() if entry.get("landing")}
+    updated = tidy_lists(original, landings)
+    if RELEASES.search(updated) and os.environ.get("GITHUB_TOKEN"):
+        try:
+            line = release_line(ask_github(), listed_repos(updated), dt.datetime.now(dt.timezone.utc))
+            updated = RELEASES.sub(lambda match: match[1] + line + match[2], updated)
+        except (urllib.error.URLError, TimeoutError, KeyError, TypeError, ValueError) as error:
+            print(f"Releases left as they are: {error}", file=sys.stderr)
     if updated != original:
         README.write_text(updated, encoding="utf-8", newline="\n")
-        print("README.md updated")
-    else:
-        print("No changes")
+    print("README.md updated" if updated != original else "No changes")
+
+
+def selftest() -> None:
+    landings = {"https://github.com/juw12/gate": "https://juw12.github.io/p/gate/"}
+    old = (
+        "- **[gate](https://juw12.github.io/gate/)** [![Source](https://img.shields.io/badge/source-x-24292f)](https://github.com/juw12/gate) "
+        "[![new](https://img.shields.io/badge/new-WIP-0969da)](https://github.com/juw12/gate): A merge gate for code written by AI agents. "
+        + "It batches and bisects tests, reverts a red main and holds risky changes for a named person. " * 2
+        + "[Windows, Mac and Android apps](https://github.com/juw12/gate#get-it-on-your-device).<br><sub><!--live-->[README](https://github.com/juw12/gate#readme) · quiet this week<!--/live--></sub>"
+    )
+    new = "- **[gate](https://juw12.github.io/gate/)**: A merge gate for code written by AI agents. <sub>[about](https://juw12.github.io/p/gate/) · [code](https://github.com/juw12/gate#readme)</sub>"
+    assert tidy(old, landings) == new, tidy(old, landings)
+    assert tidy(new, landings) == new, "a tidy bullet must stay as it is"
+    assert tidy("- a plain list item", landings) == "- a plain list item"
+    assert len(visible(shorten("word " * 80))) <= LONGEST
+    assert shorten("Uses [a very long link](https://example.com/" + "x" * 300 + ") only.").startswith("Uses [a very"), "an address does not count as text"
+    page = f"top\n{START}\n<details>\n<summary><b>Tools</b> (9)</summary>\n\n{old}\n- **[B](https://b.example)**: Second.\n\n</details>\n{END}\nend"
+    done = tidy_lists(page, landings)
+    assert "<summary><b>Tools</b><br><sub>gate, B</sub></summary>" in done and done.startswith("top\n") and done.endswith("\nend")
+    assert tidy_lists(done, landings) == done, "running twice changes nothing"
+    card = "### [Cairn](https://c.example)\n\nNotes.\n\n[Code](https://github.com/juw12/cairn#readme)\n\n## Software\n"
+    names = listed_repos(card + "\n" + new)
+    assert names == {"juw12/cairn": "Cairn", "juw12/gate": "gate"}, names
+    release = lambda tag, day: {"tagName": tag, "url": f"https://r/{tag}", "publishedAt": day, "isDraft": False, "isPrerelease": False}
+    repos = [
+        {"nameWithOwner": "juw12/gate", "isArchived": False, "releases": {"nodes": [release("desktop", "2026-12-20T00:00:00Z"), release("v0.5.0", "2026-12-01T00:00:00Z")]}},
+        {"nameWithOwner": "juw12/cairn", "isArchived": False, "releases": {"nodes": [release("v2", "2026-12-09T00:00:00Z")]}},
+        {"nameWithOwner": "juw12/unknown", "isArchived": False, "releases": {"nodes": [release("v9", "2026-12-24T00:00:00Z")]}},
+    ]
+    christmas = dt.datetime(2026, 12, 25, tzinfo=dt.timezone.utc)
+    assert release_line(repos, names, christmas) == "Latest releases: [Cairn 2](https://r/v2) (9 Dec) · [gate 0.5.0](https://r/v0.5.0) (1 Dec)"
+    assert release_line(repos, names, christmas + dt.timedelta(days=60)) == "", "old releases leave the page"
+    print("selftest passed")
 
 
 if __name__ == "__main__":
-    main()
+    selftest() if "--selftest" in sys.argv else main()

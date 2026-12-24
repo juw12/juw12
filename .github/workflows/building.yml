@@ -1,12 +1,12 @@
-name: Update Building section
+name: Keep the project lists short and current
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # every 2 hours
-  workflow_dispatch:           # "Run workflow" button
+    - cron: "17 */6 * * *"   # every 6 hours, for the line with the latest releases
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: [README.md]         # re-sort right after you edit the list
+    paths: [README.md, .github/landing.json, .github/scripts/update_building.py]
 
 permissions:
   contents: write
@@ -21,7 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Refresh activity in README.md
+      - name: Check the script
+        run: python3 .github/scripts/update_building.py --selftest
+
+      - name: Tidy the lists in README.md
         run: python3 .github/scripts/update_building.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,6 +37,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update Building section activity"
+          git commit -am "Project lists: tidy and current"
           git pull --rebase
           git push
