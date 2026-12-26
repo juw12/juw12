@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**30 listings of 8 projects on 23 places**, and 114 pending listings and launches. Checked 24 Dec 2026.
+**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 26 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -170,7 +170,6 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Steward | TinyLaunch | waiting |
 | Tagalong | Product Hunt | scheduled for 2027-01-10 |
 | Tagalong | TinyLaunch | waiting |
-| Talos | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent/issues/641) | issue open |
 | Talos | [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools/pull/1468) | pull request open |
 | Talos | [bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents/pull/743) | pull request open |
 | Talos | [EndoTheDev/Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama/pull/203) | pull request open |
