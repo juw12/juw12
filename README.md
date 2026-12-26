@@ -63,7 +63,7 @@ Project notes that live in your Git repo. Ask Claude, Cursor or Copilot why you 
 
 <br clear="left">
 
-<sub><!-- RELEASES:START -->Latest releases: [Goalie 0.4.14](https://github.com/juw12/goalie/releases/tag/v0.4.14) (9 Dec) · [Makerstall 7](https://github.com/juw12/makerstall/releases/tag/v7) (6 Dec) · [Tagalong 2.3.2](https://github.com/juw12/tagalong/releases/tag/v2.3.2) (5 Dec) · [Neon Coast 2.2.0](https://github.com/juw12/neon-coast/releases/tag/v2.2.0) (26 Nov)<!-- RELEASES:END --></sub>
+<sub><!-- RELEASES:START -->Latest releases: [Goalie 0.4.14](https://github.com/juw12/goalie/releases/tag/v0.4.14) (9 Dec) · [Makerstall 7](https://github.com/juw12/makerstall/releases/tag/v7) (6 Dec) · [Tagalong 2.3.2](https://github.com/juw12/tagalong/releases/tag/v2.3.2) (5 Dec)<!-- RELEASES:END --></sub>
 
 <!-- BUILDING:START -->
 
