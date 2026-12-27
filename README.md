@@ -23,11 +23,11 @@ By day I lead mechanical DVT and NPI for IP cameras and CCTV: waterproofing (IPX
 ## Featured
 
 <!-- featured: by hand -->
-<a href="https://zigkite.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/zigkite-dark.webp"><img src="media/cards/zigkite-light.webp" alt="Zigkite comparing two made-up print quotes for 200 copies: Studio Paper needs 310 dollars less cash, and from 278 copies North Press needs less" width="392" align="left"></picture></a>
+<a href="https://zigkite.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/cards/zigkite-dark.webp"><img src="media/cards/zigkite-light.webp" alt="Zigkite comparing two made-up supplier quotes for 200 units: Harbor Goods needs 310 dollars less cash, and from 278 units North Works needs less" width="392" align="left"></picture></a>
 
 ### [Zigkite](https://zigkite.pages.dev/)
 
-My own product, for small brands that get printed goods made. It compares two printers' quotes, shows which one needs less cash, and keeps the decision for the reorder.
+My own product, for small brands that get their products made. It compares two suppliers' quotes, shows which one needs less cash, and keeps the decision for the reorder.
 
 [Compare two quotes](https://zigkite.pages.dev/) · [Open the workspace](https://zigkite.pages.dev/workspace/)
 
