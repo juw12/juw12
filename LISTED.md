@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 26 Dec 2026.
+**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 28 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -110,7 +110,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Goalie | [TalEliyahu/Awesome-AI-Security](https://github.com/TalEliyahu/Awesome-AI-Security/pull/201) | pull request open |
 | Goalie | TinyLaunch | waiting |
 | Goalie | [wearetyomsmnv/Awesome-LLMSecOps](https://github.com/wearetyomsmnv/Awesome-LLMSecOps/pull/116) | pull request open |
-| Hoki | Product Hunt | scheduled for 2026-12-27 |
+| Hoki | [Product Hunt](https://www.producthunt.com/posts/hoki-2) | reported live; awaiting page verification |
 | Hoki | TinyLaunch | waiting |
 | Inti | Product Hunt | scheduled for 2027-01-18 |
 | Inti | TinyLaunch | waiting |
@@ -130,7 +130,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Makerstall | TinyLaunch | waiting |
 | Meetline | Product Hunt | scheduled for 2027-01-12 |
 | Meetline | TinyLaunch | waiting |
-| Mise | Product Hunt | scheduled for 2026-12-26 |
+| Mise | [Product Hunt](https://www.producthunt.com/posts/mise-3a65f90a-99b6-4a70-877d-809dbe3fdbd0) | reported live; awaiting page verification |
 | Mise | TinyLaunch | waiting |
 | Morrow | Product Hunt | scheduled for 2027-01-15 |
 | Morrow | TinyLaunch | waiting |
