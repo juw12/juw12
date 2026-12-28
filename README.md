@@ -214,6 +214,7 @@ They all run in the browser, on a computer or a phone.
 - **[Townsquare 3D](https://juw12.github.io/portfolio/townsquare-3d/)**: A shared 3D town: claim land, grow crops and trade at the market. <sub>[code](https://github.com/juw12/portfolio/tree/main/townsquare-3d#readme)</sub>
 - **[Riak](https://juw12.github.io/riak/)**: Keep an aquarium and a koi pond, a few minutes a day. <sub>[about](https://juw12.github.io/p/riak/) · [code](https://github.com/juw12/riak#readme)</sub>
 - **[Bilas](https://juw12.github.io/bilas/)**: A quiet coin laundry: wash, dry, hang and fold. Best with headphones. <sub>[about](https://juw12.github.io/p/bilas/) · [code](https://github.com/juw12/bilas#readme)</sub>
+- **[Wobblepass](https://juw12.github.io/wobblepass/)**: Put one object on the tower and send the link to a friend; whoever drops it loses. <sub>[code](https://github.com/juw12/wobblepass#readme)</sub>
 
 <details>
 <summary><b>More games and a desktop pet</b><br><sub>Mise, VALE, Game Library, Who Threw?, Pips</sub></summary>
