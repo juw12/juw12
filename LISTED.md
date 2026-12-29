@@ -1,6 +1,6 @@
 # Where the projects are listed
 
-**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 28 Dec 2026.
+**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 29 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
@@ -180,7 +180,7 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | Talos | TinyLaunch | waiting |
 | Teduh | [Product Hunt](https://www.producthunt.com/posts/teduh) | reported live; awaiting page verification |
 | Teduh | TinyLaunch | waiting |
-| Telisik | Product Hunt | scheduled for 2026-12-28 |
+| Telisik | [Product Hunt](https://www.producthunt.com/posts/telisik) | reported live; awaiting page verification |
 | Telisik | TinyLaunch | waiting |
 | Titip | Product Hunt | scheduled for 2027-01-05 |
 | Titip | TinyLaunch | waiting |
