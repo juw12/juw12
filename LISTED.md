@@ -1,10 +1,22 @@
 # Where the projects are listed
 
-**29 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 30 Dec 2026.
+**30 listings of 8 projects on 23 places**, and 113 pending listings and launches. Checked 31 Dec 2026.
 
 Listed means a page was seen or a maintainer merged the submission. Previously verified pages remain listed during temporary outages. Scheduled launches and unverified reports do not count. [ReachPilot](https://github.com/juw12/reachpilot) checks daily.
 
 ## Listed
+
+### [Cairn](https://github.com/juw12/cairn) · a second brain inside your repo, as plain Markdown, with an MCP server
+
+| Where | What it is | Since | Note |
+|---|---|---|---|
+| [Glama](https://glama.ai/mcp/servers/juw12/cairn) | MCP directory | 13 Nov 2026 | tool score A |
+| [M8ven Trust Index](https://m8ven.ai/mcp/juw12/cairn) | MCP directory | 13 Nov 2026 | grade B |
+| [MCP Toplist](https://mcptoplist.com/server/io.github.juw12%2Fcairn) | MCP directory | seen 11 Dec 2026 | picked it up from the registry by itself; found 11 Dec 2026 |
+| [mcp.so](https://mcp.so/server/cairn/juw12) | MCP directory | seen 11 Dec 2026 |  |
+| [mcpservers.org](https://mcpservers.org/servers/juw12/cairn) | MCP directory | 13 Nov 2026 |  |
+| [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.juw12/cairn) | MCP registry | 13 Nov 2026 | io.github.juw12/cairn |
+| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | curated list | 17 Nov 2026 | [pull request merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/6175) |
 
 ### [Precedent](https://github.com/juw12/precedent) · stops AI coding agents from claiming done without proof
 
@@ -17,17 +29,6 @@ Listed means a page was seen or a maintainer merged the submission. Previously v
 | [mcpservers.org](https://mcpservers.org/servers/juw12/precedent) | MCP directory | 13 Nov 2026 |  |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.juw12/precedent) | MCP registry | 13 Nov 2026 | io.github.juw12/precedent |
 | [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | curated list | 12 Dec 2026 | [pull request merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9167) |
-
-### [Cairn](https://github.com/juw12/cairn) · a second brain inside your repo, as plain Markdown, with an MCP server
-
-| Where | What it is | Since | Note |
-|---|---|---|---|
-| [M8ven Trust Index](https://m8ven.ai/mcp/juw12/cairn) | MCP directory | 13 Nov 2026 | grade B |
-| [MCP Toplist](https://mcptoplist.com/server/io.github.juw12%2Fcairn) | MCP directory | seen 11 Dec 2026 | picked it up from the registry by itself; found 11 Dec 2026 |
-| [mcp.so](https://mcp.so/server/cairn/juw12) | MCP directory | seen 11 Dec 2026 |  |
-| [mcpservers.org](https://mcpservers.org/servers/juw12/cairn) | MCP directory | 13 Nov 2026 |  |
-| [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.juw12/cairn) | MCP registry | 13 Nov 2026 | io.github.juw12/cairn |
-| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) | curated list | 17 Nov 2026 | [pull request merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/6175) |
 
 ### [Goalie](https://github.com/juw12/goalie) · checks agent skills, MCP servers and tools before you load them (formerly Hexbane)
 
